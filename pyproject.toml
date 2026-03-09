@@ -1,0 +1,12 @@
+[project]
+name = "modelbench"
+version = "0.1.0"
+description = "Benchmark speed and throughput of your local Ollama models"
+requires-python = ">=3.11"
+dependencies = [
+    "requests",
+    "rich",
+]
+
+[project.scripts]
+modelbench = "modelbench:main"
